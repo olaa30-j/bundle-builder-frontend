@@ -1,0 +1,53 @@
+[
+  {
+    "id": "cam-unlimited",
+    "name": "Cam Unlimited",
+    "badge": "Save 23%",
+    "tag": "Best Value • Unlimited Cameras",
+    "description": "Covers every Wyze camera on your account with 14-day cloud storage, Smart AI detection, and 60-second cooldown-free recording.",
+    "mainPrice": 12.99,
+    "discountPrice": 9.99,
+    "billingCycle": "month",
+    "isDefaultSelected": true,
+    "features": [
+      "Unlimited cameras covered",
+      "Person, Package, Pet & Vehicle AI",
+      "24/7 Friendly Faces & Web View",
+      "14-day continuous cloud event history"
+    ]
+  },
+  {
+    "id": "cam-plus",
+    "name": "Cam Plus",
+    "badge": null,
+    "tag": "Per Camera",
+    "description": "Essential AI alerts and full-length cloud event videos billed per active camera in your bundle.",
+    "mainPrice": 3.99,
+    "discountPrice": 2.99,
+    "billingCycle": "month",
+    "perCamera": true,
+    "isDefaultSelected": false,
+    "features": [
+      "Billed per selected camera",
+      "Person, Package & Vehicle alerts",
+      "Zero cooldown between events",
+      "14-day cloud video storage"
+    ]
+  },
+  {
+    "id": "no-plan",
+    "name": "Basic Plan (No Subscription)",
+    "badge": null,
+    "tag": "Free Forever",
+    "description": "Live stream viewing, instant motion/sound push alerts, and local microSD recording without cloud AI.",
+    "mainPrice": 0,
+    "discountPrice": null,
+    "billingCycle": "month",
+    "isDefaultSelected": false,
+    "features": [
+      "Live HD stream & two-way audio",
+      "Standard motion & sound alerts",
+      "Local recording with MicroSD card"
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "microsd-256gb",
+    "name": "Wyze MicroSD Card (256GB)",
+    "badge": "Save 18%",
+    "description": "High-endurance Class 10 card engineered for continuous 24/7 local 2.5K video recording.",
+    "mainPrice": 29.99,
+    "discountPrice": 24.46,
+    "quantity": 2,
+    "maxQuantity": 10,
+    "specs": {
+      "capacity": "256GB",
+      "speedClass": "Class 10 / U3 / V30",
+      "recordingHours": "Up to 24 days HD continuous"
+    }
+  },
+  {
+    "id": "outdoor-power-adapter",
+    "name": "Wyze Cam Outdoor Power Adapter",
+    "badge": null,
+    "description": "IP67 weatherproof 12.5 ft flat power cable to mount indoor/outdoor cams anywhere outside.",
+    "mainPrice": 13.99,
+    "discountPrice": null,
+    "quantity": 0,
+    "maxQuantity": 10,
+    "specs": {
+      "length": "12.5 ft",
+      "weatherRating": "IP67 Weatherproof"
+    }
+  },
+  {
+    "id": "window-mount",
+    "name": "Wyze Window Mount",
+    "badge": null,
+    "description": "Eliminate glass glare and reflections when pointing cameras outward through a window.",
+    "mainPrice": 7.99,
+    "discountPrice": null,
+    "quantity": 0,
+    "maxQuantity": 10,
+    "specs": {
+      "compatibility": "Wyze Cam v3 / v3 Pro / v4",
+      "material": "Anti-glare silicone"
+    }
+  },
+  {
+    "id": "extended-warranty-2yr",
+    "name": "Wyze Extended Warranty (2-Year)",
+    "badge": "Peace of Mind",
+    "description": "Covers accidental damage, power surges, and hardware defects for all devices in this bundle.",
+    "mainPrice": 24.99,
+    "discountPrice": 14.99,
+    "selectionMode": "toggle",
+    "isDefaultSelected": false,
+    "specs": {
+      "duration": "24 Months",
+      "replacement": "Express 2-day replacement"
+    }
+  }
+]

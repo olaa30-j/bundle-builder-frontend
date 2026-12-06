@@ -1,0 +1,83 @@
+[
+  {
+    "id": "sense-motion",
+    "name": "Wyze Sense Motion Sensor",
+    "badge": "Save 20%",
+    "description": "Wide 120° detection range up to 25 ft to trigger camera recording or smart automations.",
+    "mainPrice": 89.98,
+    "discountPrice": 69.98,
+    "quantity": 2,
+    "maxQuantity": 10,
+    "requiresHub": true,
+    "specs": {
+      "range": "25 ft / 120° FOV",
+      "batteryLife": "Up to 18 months",
+      "connectivity": "Sub-1GHz via Wyze Sense Hub"
+    }
+  },
+  {
+    "id": "sense-hub",
+    "name": "Wyze Sense Hub",
+    "badge": "Included Free",
+    "description": "Central bridge connecting all Wyze Sense devices with built-in siren and 10-hour backup battery.",
+    "mainPrice": 29.99,
+    "discountPrice": 0,
+    "isFreeWithSensors": true,
+    "isRequired": true,
+    "quantity": 1,
+    "maxQuantity": 1,
+    "specs": {
+      "range": "Up to 500 ft open-air",
+      "backupBattery": "10 hours",
+      "siren": "Built-in 90dB chime & alarm"
+    }
+  },
+  {
+    "id": "sense-entry-3pack",
+    "name": "Wyze Sense Entry Sensor (3-Pack)",
+    "badge": "Save 15%",
+    "description": "Know the exact second any door, window, or cabinet opens or is left ajar.",
+    "mainPrice": 34.99,
+    "discountPrice": 29.99,
+    "quantity": 0,
+    "maxQuantity": 10,
+    "requiresHub": true,
+    "specs": {
+      "packSize": 3,
+      "batteryLife": "Up to 18 months",
+      "mounting": "3M adhesive pre-applied"
+    }
+  },
+  {
+    "id": "sense-climate",
+    "name": "Wyze Sense Climate Sensor",
+    "badge": null,
+    "description": "Monitor room-by-room temperature and humidity levels with custom threshold alerts.",
+    "mainPrice": 14.99,
+    "discountPrice": null,
+    "quantity": 0,
+    "maxQuantity": 10,
+    "requiresHub": true,
+    "specs": {
+      "tempAccuracy": "±0.5°F",
+      "humidityRange": "0% – 100% RH",
+      "batteryLife": "Up to 18 months"
+    }
+  },
+  {
+    "id": "sense-leak",
+    "name": "Wyze Sense Leak Sensor",
+    "badge": null,
+    "description": "Place under sinks, water heaters, or washers for immediate water-damage alerts.",
+    "mainPrice": 16.99,
+    "discountPrice": null,
+    "quantity": 5,
+    "maxQuantity": 10,
+    "requiresHub": true,
+    "specs": {
+      "waterResistance": "IP67 waterproof",
+      "detection": "Top drip & bottom probe sensors",
+      "batteryLife": "Up to 18 months"
+    }
+  }
+]

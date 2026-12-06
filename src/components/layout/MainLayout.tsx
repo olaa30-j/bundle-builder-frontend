@@ -8,7 +8,7 @@ type MainLayoutProps = {
 function MainLayout({ children, className = "" }: MainLayoutProps) {
   return (
     <main className={`min-h-screen w-full bg-white ${className}`}>
-      <div className="mx-auto w-full max-w-[1213px] mobile-container">
+      <div className="mx-auto mobile-container">
         {children}
       </div>
     </main>
