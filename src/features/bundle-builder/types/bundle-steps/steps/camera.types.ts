@@ -16,6 +16,7 @@ export type CameraProduct = {
   _id: string;
   name: string;
   description: string;
+  quantity?: number;
   imageUrl: string;
   mainPrice?: number;
   discountPrice: number | null;
