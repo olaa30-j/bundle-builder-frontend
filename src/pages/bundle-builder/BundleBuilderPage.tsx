@@ -1,7 +1,11 @@
+import BuilderSteps from "../../features/bundle-builder/components/bundle-steps/BuilderSteps"
 
 const BundleBuilderPage = () => {
   return (
-    <div>BundleBuilderPage</div>
+    <div className="bundle-page-layout">
+      <BuilderSteps />
+      <BuilderSteps />
+    </div>
   )
 }
 

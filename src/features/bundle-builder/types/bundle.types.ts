@@ -17,7 +17,7 @@ export type SelectedAccessory = {
 };
 
 export type BundleState = {
-  activeStep: 1 | 2 | 3 | 4;
+  activeStep: 1 | 2 | 3 | 4 | null;
 
   selectedPlan: string | null;
 
@@ -30,7 +30,7 @@ export type BundleState = {
 
 export type BundleActions = {
   // Step
-  setActiveStep: (step: BundleStep) => void;
+  setActiveStep: (step: BundleStep | null) => void;
 
   // Plan
   setSelectedPlan: (planId: string | null) => void;

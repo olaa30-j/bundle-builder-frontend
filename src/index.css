@@ -1,21 +1,81 @@
+
 @import "tailwindcss";
 
 /* =========================================
-   1. DESIGN TOKENS
+   1. FONT FACE DECLARATIONS
 ========================================= */
+
+/* Gilroy - Regular */
+@font-face {
+  font-family: "Gilroy";
+  src: url("./assets/fonts/Gilroy-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Gilroy - Medium */
+@font-face {
+  font-family: "Gilroy";
+  src: url("./assets/fonts/Gilroy-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Gilroy - SemiBold */
+@font-face {
+  font-family: "Gilroy";
+  src: url("./assets/fonts/Gilroy-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Gilroy - Bold */
+@font-face {
+  font-family: "Gilroy";
+  src: url("./assets/fonts/Gilroy-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Gilroy - Regular Italic */
+@font-face {
+  font-family: "Gilroy";
+  src: url("./assets/fonts/Gilroy-RegularItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* TT Norms Pro - Bold */
+@font-face {
+  font-family: "TT Norms Pro";
+  src: url("./assets/fonts/TTNormsProExpanded-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* =========================================
+   2. DESIGN TOKENS
+========================================= */
+
 :root {
-  /* Brand */
+  /* Brand Colors */
   --color-primary: #4e2fd2;
   --color-primary-light: #edf4ff;
   --color-accent: #0aa288;
-  --color-accent-light: #1df0bb0a;
+  --color-accent-light: rgba(29, 240, 187, 0.039);
 
-  /* Text */
+  /* Text Colors */
   --color-text-primary: #1f1f1f;
   --color-text-secondary: #575757;
   --color-text-subtitle: #484848;
 
-  /* Gray */
+  /* Gray Colors */
   --color-gray-200: #f0f4f7;
   --color-gray-300: #e6ebf0;
   --color-gray: #6f7882;
@@ -24,93 +84,104 @@
   /* Discount */
   --color-discount: #575757;
 
-  /* Borders */
-  --color-border-primary: #4e2fd2b2;
+  /* Border Colors */
+  --color-border-primary: rgba(78, 47, 210, 0.698);
   --color-border-accent: #0aa288;
   --color-border-gray: #cccccc;
   --color-border-button: #e6ebf0;
 
-  /* Fonts */
+  /* Font Families */
   --font-primary: "Gilroy", sans-serif;
   --font-secondary: "TT Norms Pro", sans-serif;
 
-  /* Font weights */
+  /* Font Weights */
   --font-weight-regular: 400;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
 
-  /* Typography */
+  /* Mobile H1 Typography */
   --mobile-h1-size: 31.88px;
   --mobile-h1-weight: 700;
   --mobile-h1-line-height: 1.1;
   --mobile-h1-letter-spacing: -0.06px;
 
+  /* H2 Typography */
   --h2-mobile-size: 22px;
   --h2-tablet-size: 28px;
   --h2-desktop-size: 22px;
   --h2-font-weight: 600;
   --h2-line-height: 1;
 
-  /* Radius */
+  /* Border Radius */
   --radius-main: 10px;
   --radius-variant: 2px;
   --radius-quantity: 4px;
 
-  /* Border widths */
+  /* Border Widths */
   --border-width-main: 2px;
   --border-width-variant: 0.5px;
   --border-width-quantity: 2px;
 
-  /* Quantity */
+  /* Quantity Controls */
   --quantity-gap: 10px;
 
-  /* Layout */
+  /* Container Spacing */
   --mobile-container-padding-y: 31px;
   --mobile-container-padding-x: 15px;
-  --tablet-container-padding-x: 105px;
-  --desktop-container-padding-x: 122px;
+  --tablet-container-padding-x: clamp(24px, 5vw, 64px);
+  --desktop-container-padding-x: clamp(40px, 8.4722vw, 122px);
 
+  /* Section Spacing */
   --layout-section-padding-y: 10px;
   --layout-section-padding-x: 5px;
 }
 
 /* =========================================
-   2. TAILWIND THEME
+   3. TAILWIND THEME
 ========================================= */
+
 @theme {
+  /* Brand Colors */
   --color-primary: #4e2fd2;
   --color-primary-light: #edf4ff;
   --color-accent: #0aa288;
-  --color-accent-light: #1df0bb0a;
+  --color-accent-light: rgba(29, 240, 187, 0.039);
 
+  /* Text Colors */
   --color-text-primary: #1f1f1f;
   --color-text-secondary: #575757;
   --color-text-subtitle: #484848;
 
+  /* Gray Colors */
   --color-gray-200: #f0f4f7;
   --color-gray-300: #e6ebf0;
   --color-gray: #6f7882;
   --color-light-gray: #a8b2bd;
 
+  /* Discount */
   --color-discount: #575757;
 
-  --color-border-primary: #4e2fd2b2;
+  /* Border Colors */
+  --color-border-primary: rgba(78, 47, 210, 0.698);
   --color-border-accent: #0aa288;
   --color-border-gray: #cccccc;
   --color-border-button: #e6ebf0;
 
+  /* Font Families */
   --font-primary: "Gilroy", sans-serif;
   --font-secondary: "TT Norms Pro", sans-serif;
 
+  /* Border Radius */
   --radius-main: 10px;
   --radius-variant: 2px;
   --radius-quantity: 4px;
 }
 
 /* =========================================
-   3. BASE LAYER
+   4. BASE STYLES
 ========================================= */
+
 @layer base {
   *,
   *::before,
@@ -119,6 +190,7 @@
   }
 
   html {
+    min-width: 320px;
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
   }
@@ -126,21 +198,22 @@
   body {
     margin: 0;
     padding: 0;
-    min-width: 320px;
-    max-width: 1440px;
-    font-family: var(--font-primary);
     color: var(--color-text-primary);
+    font-family: var(--font-primary);
+    font-weight: var(--font-weight-regular);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
-  .h2 {
+  /* H2 */
+  h2 {
     font-family: var(--font-primary);
     font-size: var(--h2-mobile-size);
     font-weight: var(--h2-font-weight);
     line-height: var(--h2-line-height);
   }
 
+  /* Mobile H1 */
   .mobile-h1 {
     font-family: var(--font-primary);
     font-size: var(--mobile-h1-size);
@@ -150,41 +223,86 @@
     text-align: center;
   }
 
+  /* Mobile Container */
   .mobile-container {
-    padding: var(--mobile-container-padding-y) var(--mobile-container-padding-x);
+    padding: var(--mobile-container-padding-y)
+      var(--mobile-container-padding-x);
   }
 
+  /* Mobile Section */
   .mobile-layout-section {
-    padding: var(--layout-section-padding-y) var(--layout-section-padding-x);
+    padding: var(--layout-section-padding-y)
+      var(--layout-section-padding-x);
   }
 
+  /* Tablet Styles */
   @media (min-width: 768px) {
-    .h2 {
+    h2 {
       font-size: var(--h2-tablet-size);
     }
 
     .mobile-container {
-      padding-left: var(--tablet-container-padding-x);
       padding-right: var(--tablet-container-padding-x);
+      padding-left: var(--tablet-container-padding-x);
     }
   }
 
+  /* Desktop Styles */
   @media (min-width: 1024px) {
-    .h2 {
-      font-family: "Gilroy-SemiBold", var(--font-primary);
+    h2 {
       font-size: var(--h2-desktop-size);
     }
 
     .mobile-container {
-      padding-left: var(--desktop-container-padding-x);
       padding-right: var(--desktop-container-padding-x);
+      padding-left: var(--desktop-container-padding-x);
     }
   }
 }
 
 /* =========================================
-   4. ACCESSIBILITY
+   5. COMPONENT STYLES
 ========================================= */
+
+@layer components {
+  /* Bundle Page Layout */
+  .bundle-page-layout {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 0;
+
+    /* Tablet Layout */
+    @media (min-width: 768px) {
+      padding-top: 18.36px;
+      padding-bottom: 30px;
+      gap: 33.58px;
+    }
+
+    /* Desktop Layout */
+    @media (min-width: 1025px) {
+      grid-template-columns: 64.2148% 33.362%;
+      padding: 18.36px 0 18.64px 0;
+      gap: 29px;
+    }
+  }
+
+  /* Checkout Button */
+  .checkout-button {
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    font-size: 17px;
+    line-height: 100%;
+    letter-spacing: 0;
+    text-align: center;
+    vertical-align: middle;
+  }
+}
+
+/* =========================================
+   6. ACCESSIBILITY
+========================================= */
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
