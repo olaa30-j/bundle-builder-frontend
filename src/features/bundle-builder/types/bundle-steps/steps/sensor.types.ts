@@ -1,3 +1,4 @@
+
 export type SensorSpecs = {
   range?: string;
   batteryLife?: string;
@@ -14,6 +15,7 @@ export type SensorSpecs = {
 
 export type Sensor = {
   id: string;
+  image: string;
   name: string;
   badge: string | null;
   description: string;
@@ -24,5 +26,7 @@ export type Sensor = {
   requiresHub?: boolean;
   isFreeWithSensors?: boolean;
   isRequired?: boolean;
+  freeWithPlans?: string;
+  freeQuantity?: number;
   specs: SensorSpecs;
 };

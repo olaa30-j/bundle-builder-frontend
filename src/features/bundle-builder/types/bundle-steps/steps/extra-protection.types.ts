@@ -1,13 +1,11 @@
-export type ExtraProtectionSpecs = {
-  capacity?: string;
-  speedClass?: string;
-  recordingHours?: string;
-  length?: string;
-  weatherRating?: string;
-  compatibility?: string;
-  material?: string;
-  duration?: string;
-  replacement?: string;
+export type ExtraProtectionVariant = {
+  name: string;
+  value: string;
+  imageUrl?: string;
+  mainPrice: number;
+  discountPrice: number | null;
+  quantity: number;
+  discountPercent?: number;
 };
 
 export type ExtraProtection = {
@@ -15,11 +13,12 @@ export type ExtraProtection = {
   name: string;
   badge: string | null;
   description: string;
-  mainPrice: number;
-  discountPrice: number | null;
+  imageUrl?: string;
+  mainPrice?: number;
+  discountPrice?: number | null;
   quantity?: number;
   maxQuantity?: number;
+  variants: ExtraProtectionVariant[];
   selectionMode?: "toggle";
   isDefaultSelected?: boolean;
-  specs: ExtraProtectionSpecs;
 };

@@ -1,6 +1,8 @@
+
 [
   {
     "id": "sense-motion",
+    "image": "/src/assets/sensor/sensor1.png",
     "name": "Wyze Sense Motion Sensor",
     "badge": "Save 20%",
     "description": "Wide 120° detection range up to 25 ft to trigger camera recording or smart automations.",
@@ -9,6 +11,8 @@
     "quantity": 2,
     "maxQuantity": 10,
     "requiresHub": true,
+    "freeWithPlans": "cam-plus",
+    "freeQuantity": 2,
     "specs": {
       "range": "25 ft / 120° FOV",
       "batteryLife": "Up to 18 months",
@@ -17,13 +21,15 @@
   },
   {
     "id": "sense-hub",
+    "image": "/src/assets/sensor/sensor2.png",
     "name": "Wyze Sense Hub",
     "badge": "Included Free",
     "description": "Central bridge connecting all Wyze Sense devices with built-in siren and 10-hour backup battery.",
     "mainPrice": 29.99,
-    "discountPrice": 0,
-    "isFreeWithSensors": true,
+    "discountPrice": null,
     "isRequired": true,
+    "freeWithPlans": "cam-unlimited",
+    "freeQuantity": 1,
     "quantity": 1,
     "maxQuantity": 1,
     "specs": {
@@ -34,6 +40,7 @@
   },
   {
     "id": "sense-entry-3pack",
+    "image": "/src/assets/icons/notfound.jfif",
     "name": "Wyze Sense Entry Sensor (3-Pack)",
     "badge": "Save 15%",
     "description": "Know the exact second any door, window, or cabinet opens or is left ajar.",
@@ -50,12 +57,13 @@
   },
   {
     "id": "sense-climate",
+    "image": "/src/assets/icons/notfound.jfif",
     "name": "Wyze Sense Climate Sensor",
     "badge": null,
     "description": "Monitor room-by-room temperature and humidity levels with custom threshold alerts.",
     "mainPrice": 14.99,
     "discountPrice": null,
-    "quantity": 0,
+    "quantity": 3,
     "maxQuantity": 10,
     "requiresHub": true,
     "specs": {
@@ -66,6 +74,7 @@
   },
   {
     "id": "sense-leak",
+    "image": "/src/assets/icons/notfound.jfif",
     "name": "Wyze Sense Leak Sensor",
     "badge": null,
     "description": "Place under sinks, water heaters, or washers for immediate water-damage alerts.",

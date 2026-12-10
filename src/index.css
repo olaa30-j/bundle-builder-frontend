@@ -1,66 +1,59 @@
-
 @import "tailwindcss";
 
 /* =========================================
-   1. FONT FACE DECLARATIONS
+   FONT FACE DECLARATIONS
 ========================================= */
 
-/* Gilroy - Regular */
 @font-face {
   font-family: "Gilroy";
-  src: url("./assets/fonts/Gilroy-Regular.ttf") format("truetype");
+  src: url("../assets/fonts/Gilroy-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
-/* Gilroy - Medium */
 @font-face {
   font-family: "Gilroy";
-  src: url("./assets/fonts/Gilroy-Medium.ttf") format("truetype");
+  src: url("../assets/fonts/Gilroy-Medium.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 
-/* Gilroy - SemiBold */
 @font-face {
   font-family: "Gilroy";
-  src: url("./assets/fonts/Gilroy-SemiBold.ttf") format("truetype");
+  src: url("../assets/fonts/Gilroy-SemiBold.ttf") format("truetype");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 
-/* Gilroy - Bold */
 @font-face {
   font-family: "Gilroy";
-  src: url("./assets/fonts/Gilroy-Bold.ttf") format("truetype");
+  src: url("../assets/fonts/Gilroy-Bold.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
-/* Gilroy - Regular Italic */
 @font-face {
   font-family: "Gilroy";
-  src: url("./assets/fonts/Gilroy-RegularItalic.ttf") format("truetype");
+  src: url("../assets/fonts/Gilroy-RegularItalic.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 
-/* TT Norms Pro - Bold */
 @font-face {
   font-family: "TT Norms Pro";
-  src: url("./assets/fonts/TTNormsProExpanded-Bold.ttf") format("truetype");
+  src: url("../assets/fonts/TTNormsProExpanded-Bold.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 /* =========================================
-   2. DESIGN TOKENS
+   DESIGN TOKENS
 ========================================= */
 
 :root {
@@ -72,17 +65,24 @@
 
   /* Text Colors */
   --color-text-primary: #1f1f1f;
+  --color-text-primary-opacity: rgb(31, 31, 31, 0.75);
+  --color-text-primary-light: #484848;
   --color-text-secondary: #575757;
   --color-text-subtitle: #484848;
 
   /* Gray Colors */
   --color-gray-200: #f0f4f7;
   --color-gray-300: #e6ebf0;
+  --color-gray-400: #F1F1F2;
+  --color-gray-500: #CED6DE;
+  --color-gray-700: #525963;
+  --color-dark-gray: #0B0D10;
   --color-gray: #6f7882;
   --color-light-gray: #a8b2bd;
 
   /* Discount */
-  --color-discount: #575757;
+  --color-discount-main: #D8392B;
+  --color-discount-review: #575757;
 
   /* Border Colors */
   --color-border-primary: rgba(78, 47, 210, 0.698);
@@ -100,45 +100,96 @@
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
 
-  /* Mobile H1 Typography */
+  /* Typography System */
   --mobile-h1-size: 31.88px;
   --mobile-h1-weight: 700;
   --mobile-h1-line-height: 1.1;
-  --mobile-h1-letter-spacing: -0.06px;
 
-  /* H2 Typography */
   --h2-mobile-size: 22px;
   --h2-tablet-size: 28px;
   --h2-desktop-size: 22px;
   --h2-font-weight: 600;
   --h2-line-height: 1;
 
-  /* Border Radius */
+  --h3-mobile-size: 20px;
+  --h3-tablet-size: 22px;
+  --h3-desktop-size: 20px;
+
+  --h4-mobile-size: 18px;
+  --h4-tablet-size: 20px;
+  --h4-desktop-size: 18px;
+
+  --h5-mobile-size: 18px;
+  --h5-tablet-size: 18px;
+  --h5-desktop-size: 16px;
+
+  --h6-mobile-size: 14px;
+  --h6-tablet-size: 16px;
+  --h6-desktop-size: 14px;
+
+  --button-a-size: 16px;
+  --button-b-size: 14px;
+
+  --label-a-size: 10px;
+  --label-b-size: 12px;
+
+  --product-description-mobile-size: 12px;
+  --product-description-tablet-size: 14px;
+  --product-description-desktop-size: 12px;
+  --product-description-weight: 500;
+  --product-description-line-height: 1.3;
+  --product-description-letter-spacing: 0.6px;
+
+  --heading-weight: 600;
+  --heading-line-height: 1;
+  --heading-letter-spacing: 0.6px;
+
+  --button-weight: 600;
+  --button-line-height: 1;
+  --button-letter-spacing: 0.3px;
+
+  --label-weight: 500;
+  --label-line-height: 1;
+  --label-letter-spacing: 0.3px;
+
+  --letter-spacing-a: -0.06px;
+  --letter-spacing-b: 1.6px;
+  --letter-spacing-c: 0.6px;
+
+  --line-height-a: 16px;
+
   --radius-main: 10px;
   --radius-variant: 2px;
   --radius-quantity: 4px;
+  --radius-medium: 7px;
+  --radius-small:5px;
 
-  /* Border Widths */
   --border-width-main: 2px;
   --border-width-variant: 0.5px;
   --border-width-quantity: 2px;
 
-  /* Quantity Controls */
   --quantity-gap: 10px;
 
-  /* Container Spacing */
   --mobile-container-padding-y: 31px;
   --mobile-container-padding-x: 15px;
   --tablet-container-padding-x: clamp(24px, 5vw, 64px);
-  --desktop-container-padding-x: clamp(40px, 8.4722vw, 122px);
+  --desktop-container-padding-x: clamp(32px, 5vw, 70px);
+  --large-desktop-container-padding-x: 122px;
 
-  /* Section Spacing */
   --layout-section-padding-y: 10px;
   --layout-section-padding-x: 5px;
+  --section-padding-x: 15px;
+
+  --save-system-mobile-size: 12px;
+  --save-system-tablet-size: 14px;
+  --save-system-desktop-size: 14px;
+  --save-system-weight: 400;
+  --save-system-line-height: 1.2;
+  --save-system-letter-spacing: -0.2px;
 }
 
 /* =========================================
-   3. TAILWIND THEME
+   TAILWIND THEME
 ========================================= */
 
 @theme {
@@ -150,17 +201,24 @@
 
   /* Text Colors */
   --color-text-primary: #1f1f1f;
+  --color-text-primary-opacity: rgb(31, 31, 31, 0.75);
+  --color-text-primary-light: #484848;
   --color-text-secondary: #575757;
   --color-text-subtitle: #484848;
 
   /* Gray Colors */
   --color-gray-200: #f0f4f7;
   --color-gray-300: #e6ebf0;
+  --color-gray-400: #F1F1F2;
+  --color-gray-500: #CED6DE;
+  --color-gray-700: #525963;
+  --color-dark-gray: #0B0D10;
   --color-gray: #6f7882;
   --color-light-gray: #a8b2bd;
 
   /* Discount */
-  --color-discount: #575757;
+  --color-discount-main: #D8392B;
+  --color-discount-review: #575757;
 
   /* Border Colors */
   --color-border-primary: rgba(78, 47, 210, 0.698);
@@ -172,14 +230,82 @@
   --font-primary: "Gilroy", sans-serif;
   --font-secondary: "TT Norms Pro", sans-serif;
 
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Headings */
+  --text-h1: var(--mobile-h1-size);
+  --text-h1--line-height: var(--mobile-h1-line-height);
+  --text-h1--letter-spacing: var(--letter-spacing-a);
+
+  --text-h2: var(--h2-mobile-size);
+  --text-h2--line-height: var(--h2-line-height);
+
+  --text-h3: var(--h3-mobile-size);
+  --text-h3--line-height: var(--heading-line-height);
+  --text-h3--letter-spacing: var(--heading-letter-spacing);
+
+  --text-h4: var(--h4-mobile-size);
+  --text-h4--line-height: var(--heading-line-height);
+  --text-h4--letter-spacing: var(--heading-letter-spacing);
+
+  --text-h5: var(--h5-mobile-size);
+  --text-h5--line-height: var(--heading-line-height);
+  --text-h5--letter-spacing: var(--heading-letter-spacing);
+
+  --text-h6: var(--h6-mobile-size);
+  --text-h6--line-height: var(--heading-line-height);
+  --text-h6--letter-spacing: var(--heading-letter-spacing);
+
+  /* Buttons */
+  --text-button-a: var(--button-a-size);
+  --text-button-a--line-height: var(--button-line-height);
+  --text-button-a--letter-spacing: var(--button-letter-spacing);
+
+  --text-button-b: var(--button-b-size);
+  --text-button-b--line-height: var(--button-line-height);
+  --text-button-b--letter-spacing: var(--button-letter-spacing);
+
+  /* Labels */
+  --text-label-a: var(--label-a-size);
+  --text-label-a--line-height: var(--label-line-height);
+  --text-label-a--letter-spacing: var(--letter-spacing-c);
+
+  --text-label-b: var(--label-b-size);
+  --text-label-b--line-height: var(--label-line-height);
+  --text-label-b--letter-spacing: var(--label-letter-spacing);
+
+  /* Product Description */
+  --text-product-description: var(--product-description-mobile-size);
+  --text-product-description--line-height: var(--product-description-line-height);
+  --text-product-description--letter-spacing: var(--product-description-letter-spacing);
+
+  /* Line Height */
+  --line-height-a: 16px;
+
   /* Border Radius */
   --radius-main: 10px;
   --radius-variant: 2px;
   --radius-quantity: 4px;
+  --radius-medium: 7px;
+  --radius-small:5px;
+  
+  /* Section Spacing */
+  --spacing-layout-section-y: 10px;
+  --spacing-layout-section-x: 5px;
+  --spacing-section-x: 15px;
+
+  /* Save System Text */
+  --text-save-system: var(--save-system-mobile-size);
+  --text-save-system--line-height: var(--save-system-line-height);
+  --text-save-system--letter-spacing: var(--save-system-letter-spacing);
 }
 
 /* =========================================
-   4. BASE STYLES
+   BASE STYLES
 ========================================= */
 
 @layer base {
@@ -205,12 +331,29 @@
     -moz-osx-font-smoothing: grayscale;
   }
 
-  /* H2 */
   h2 {
     font-family: var(--font-primary);
     font-size: var(--h2-mobile-size);
     font-weight: var(--h2-font-weight);
     line-height: var(--h2-line-height);
+  }
+
+  /* Interactive elements */
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  /* Caret color for text inputs */
+  input,
+  textarea,
+  select,
+  [contenteditable="true"] {
+    caret-color: var(--color-primary);
   }
 
   /* Mobile H1 */
@@ -219,20 +362,18 @@
     font-size: var(--mobile-h1-size);
     font-weight: var(--mobile-h1-weight);
     line-height: var(--mobile-h1-line-height);
-    letter-spacing: var(--mobile-h1-letter-spacing);
+    letter-spacing: var(--letter-spacing-a);
     text-align: center;
   }
 
   /* Mobile Container */
   .mobile-container {
-    padding: var(--mobile-container-padding-y)
-      var(--mobile-container-padding-x);
+    padding: var(--mobile-container-padding-y) 0 0 0;
   }
 
   /* Mobile Section */
   .mobile-layout-section {
-    padding: var(--layout-section-padding-y)
-      var(--layout-section-padding-x);
+    padding: var(--layout-section-padding-y) var(--layout-section-padding-x);
   }
 
   /* Tablet Styles */
@@ -245,9 +386,21 @@
       padding-right: var(--tablet-container-padding-x);
       padding-left: var(--tablet-container-padding-x);
     }
+
+    :root {
+      --label-a-size: 12px;
+
+      --h3-mobile-size: var(--h3-tablet-size);
+      --h4-mobile-size: var(--h4-tablet-size);
+      --h5-mobile-size: var(--h5-tablet-size);
+      --h6-mobile-size: var(--h6-tablet-size);
+
+      --product-description-mobile-size: var(--product-description-tablet-size);
+      --save-system-mobile-size: var(--save-system-tablet-size);
+    }
   }
 
-  /* Desktop Styles */
+  /* Desktop */
   @media (min-width: 1024px) {
     h2 {
       font-size: var(--h2-desktop-size);
@@ -258,61 +411,133 @@
       padding-left: var(--desktop-container-padding-x);
     }
   }
+
+  /* Desktop Typography */
+  @media (min-width: 1025px) {
+    :root {
+      --h3-mobile-size: var(--h3-desktop-size);
+      --h4-mobile-size: var(--h4-desktop-size);
+      --h5-mobile-size: var(--h5-desktop-size);
+      --h6-mobile-size: var(--h6-desktop-size);
+
+      --product-description-mobile-size: var(--product-description-desktop-size);
+    }
+  }
+
+  /* Large Desktop */
+  @media (min-width: 1440px) {
+    .mobile-container {
+      padding-right: var(--large-desktop-container-padding-x);
+      padding-left: var(--large-desktop-container-padding-x);
+    }
+  }
 }
 
 /* =========================================
-   5. COMPONENT STYLES
+   SHARED COMPONENT STYLES
 ========================================= */
 
 @layer components {
-  /* Bundle Page Layout */
-  .bundle-page-layout {
-    display: grid;
-    width: 100%;
-    grid-template-columns: repeat(1, minmax(0, 1fr));
-    gap: 0;
-
-    /* Tablet Layout */
-    @media (min-width: 768px) {
-      padding-top: 18.36px;
-      padding-bottom: 30px;
-      gap: 33.58px;
-    }
-
-    /* Desktop Layout */
-    @media (min-width: 1025px) {
-      grid-template-columns: 64.2148% 33.362%;
-      padding: 18.36px 0 18.64px 0;
-      gap: 29px;
-    }
+  /* Typography Components */
+  .heading-h1 {
+    @apply font-primary text-h1 font-bold;
   }
 
-  /* Checkout Button */
-  .checkout-button {
-    font-family: var(--font-secondary);
-    font-weight: 700;
-    font-size: 17px;
-    line-height: 100%;
-    letter-spacing: 0;
-    text-align: center;
-    vertical-align: middle;
+  .heading-h2 {
+    @apply font-primary text-h2 font-semibold;
+  }
+
+  .heading-h3 {
+    @apply font-primary text-h3 font-semibold;
+  }
+
+  .heading-h4 {
+    @apply font-primary text-h4 font-semibold;
+  }
+
+  .heading-h5 {
+    @apply font-primary text-h5 font-semibold;
+  }
+
+  .heading-h6 {
+    @apply font-primary text-h6 font-semibold;
+  }
+
+  .button-a {
+    @apply font-primary text-button-a font-semibold;
+  }
+
+  .button-b {
+    @apply font-primary text-button-b font-semibold;
+  }
+
+  .label-a {
+    @apply font-primary text-label-a font-medium uppercase text-text-subtitle;
+    letter-spacing: var(--letter-spacing-c);
+  }
+
+  .label-b {
+    @apply font-primary text-label-b font-medium;
+  }
+
+  /* Card */
+  .card-layout {
+    @apply flex overflow-hidden rounded-main border border-[2px] bg-white;
+  }
+
+  .card-selected {
+    @apply border-border-primary;
+  }
+
+  .card-unselected {
+    @apply border-transparent;
+  }
+
+  /* Badge */
+  .badge {
+    @apply absolute left-0 top-0 rounded-main bg-primary px-[6px] py-[2px] text-[12px] font-semibold text-white;
+    font-family: "Gilroy", sans-serif;
+  }
+
+  /* Product Description */
+  .product-description {
+    @apply font-primary text-product-description font-medium text-text-primary-light;
+  }
+
+  /* Price */
+  .price-original {
+    @apply text-[16px] leading-[100%] tracking-[0.6px] text-discount-main;
+    font-family: var(--font-primary);
+    font-weight: 400;
+  }
+
+  .price-final {
+    @apply text-[16px] leading-[100%] tracking-[0.6px] text-discount-review;
+    font-family: var(--font-primary);
+    font-weight: 400;
   }
 }
 
 /* =========================================
-   6. ACCESSIBILITY
+   ACCESSIBILITY — REDUCED MOTION & NO ANIMATIONS
 ========================================= */
+
+*,
+*::before,
+*::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* Keep loading indicators functional */
+.animate-pulse,
+.animate-spin,
+[role="progressbar"] {
+  animation: revert !important;
+}
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
   }
 }

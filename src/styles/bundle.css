@@ -1,0 +1,154 @@
+@reference "../index.css";
+
+/* =========================================
+   BUNDLE PAGE — PAGE-SPECIFIC STYLES
+========================================= */
+
+@layer components {
+
+  /* Bundle Page Layout */
+  .bundle-page-layout {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 0;
+
+    @media (min-width: 768px) {
+      padding-top: 18.36px;
+      padding-bottom: 30px;
+      gap: 33.58px;
+    }
+
+    @media (min-width: 1025px) {
+      grid-template-columns: 64.2148% 33.362%;
+      padding: 18.36px 0 18.64px 0;
+      gap: 29px;
+    }
+  }
+
+  /* Variant Scroll */
+  .variant-scroll {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-primary) var(--color-gray-200);
+  }
+
+  .variant-scroll::-webkit-scrollbar {
+    height: 2px;
+  }
+
+  .variant-scroll::-webkit-scrollbar-track {
+    background: var(--color-gray-200);
+    border-radius: 999px;
+  }
+
+  .variant-scroll::-webkit-scrollbar-thumb {
+    background: var(--color-primary);
+    border-radius: 999px;
+  }
+
+  .variant-scroll::-webkit-scrollbar-thumb:hover {
+    background: var(--color-border-primary);
+  }
+
+  /* Badge Variant */
+  .badge-2 {
+    @apply font-primary text-[12px] font-medium leading-[100%] tracking-[-5%] text-white bg-primary rounded-[3px] px-[8px] py-[5px];
+
+    @media (min-width: 768px) {
+      font-size: 16px;
+      padding: 8px;
+    }
+
+    @media (min-width: 1025px) {
+      font-size: 12px;
+      padding: 5px 8px;
+    }
+  }
+
+  /* Price Highlight */
+  .price-highlight {
+    @apply font-primary text-[24px] font-bold leading-[32px] tracking-[-0.13%] align-middle text-primary;
+
+    @media (min-width: 768px) {
+      font-size: 28px;
+    }
+
+    @media (min-width: 1025px) {
+      font-size: 24px;
+    }
+  }
+
+  .price-original-text {
+    @apply font-primary text-[18px] font-medium leading-[20px] tracking-[0.25%] text-gray line-through text-center;
+
+    @media (min-width: 768px) {
+      font-size: 22px;
+    }
+
+    @media (min-width: 1025px) {
+      font-size: 18px;
+    }
+  }
+
+  /* Review Panel */
+  .review-section-layout {
+    @apply border-t border-gray-500 pt-[15px] pb-[10px];
+  }
+
+  .review-panel {
+    @apply bg-primary-light rounded-main pt-[15px] pb-[20px] px-section-x flex flex-col md:flex-row lg:flex-col md:gap-[52px] lg:gap-0;
+  }
+
+  .review-item-row {
+    @apply flex items-center justify-between gap-3;
+  }
+
+  .empty-state {
+    @apply py-2 text-sm text-gray-500;
+  }
+
+  .section-header {
+    @apply font-primary font-normal text-light-gray text-[12px] leading-[16px] tracking-[0.03em] uppercase;
+  }
+
+  .save-system-text {
+    @apply font-primary text-save-system font-normal italic underline text-text-subtitle;
+  }
+
+  .review-original-price {
+    @apply font-primary font-medium text-gray text-[12px] leading-[16px] tracking-[0.005em] text-right align-middle line-through;
+
+    @media (min-width: 768px) {
+      font-size: 16px;
+    }
+
+    @media (min-width: 1025px) {
+      font-size: 14px;
+    }
+  }
+
+  .review-highlight-price {
+    @apply font-primary font-semibold text-primary text-[12px] leading-[16px] tracking-[0.005em] text-right align-middle;
+
+    @media (min-width: 768px) {
+      font-size: 16px;
+    }
+
+    @media (min-width: 1025px) {
+      font-size: 14px;
+    }
+  }
+
+  .title-product-review {
+    @apply font-primary font-medium text-dark-gray text-[12px] leading-[16px] tracking-[0.005em];
+
+    @media (min-width: 768px) {
+      font-size: 18px;
+    }
+
+    @media (min-width: 1025px) {
+      font-size: 14px;
+    }
+  }
+}
