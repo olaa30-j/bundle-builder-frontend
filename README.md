@@ -70,7 +70,7 @@ Backend technologies and implementation details are documented separately accord
 
 The application separates UI components, business logic, global state, and server data management to keep the codebase organized and maintainable.
 
-
+```text
 bundle-builder-frontend/
 ├── public/
 ├── src/
