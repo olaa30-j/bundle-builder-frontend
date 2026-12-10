@@ -50,7 +50,7 @@ const BuilderStep = ({
             : "border-b-[0.5px] border-text-primary mt-[13px]"
         }
       >
-        {/* StepHeader should expose its expanded/collapsed state to assistive technology. */}
+        {/* StepHeader exposes its expanded/collapsed state to assistive technology. */}
         <StepHeader
           stepNumber={stepNumber}
           title={title}
@@ -61,31 +61,40 @@ const BuilderStep = ({
         />
       </div>
 
-      {isExpanded && (
-        // Only the expanded step content is rendered.
-        <div className="px-section-x">
-          <div className="py-[15px]">
-            {children}
-          </div>
+      <div
+        className={`grid transition-[grid-template-rows,opacity] duration-700 ease-in-out ${
+          isExpanded
+            ? "grid-rows-[1fr] opacity-100"
+            : "grid-rows-[0fr] opacity-0"
+        }`}
+        aria-hidden={!isExpanded}
+        inert={!isExpanded}
+      >
+        <div className="min-h-0 overflow-hidden">
+          <div className="px-section-x">
+            <div className="py-[15px]">
+              {children}
+            </div>
 
-          {error && (
-            // Announces validation errors to screen reader users.
-            <p
-              role="alert"
-              className="mb-4 text-sm font-medium text-red-600 text-center"
-            >
-              {error}
-            </p>
-          )}
+            {error && (
+              // Announces validation errors to screen reader users.
+              <p
+                role="alert"
+                className="mb-4 text-sm font-medium text-red-600 text-center"
+              >
+                {error}
+              </p>
+            )}
 
-          <div className="text-center">
-            {/* Navigation button moves the user to the next step or finishes the builder. */}
-            <StepNavigationButton onClick={onNext}>
-              {isLastStep ? "Finished" : `Next: ${nextStepTitle}`}
-            </StepNavigationButton>
+            <div className="text-center">
+              {/* Navigation button moves the user to the next step or finishes the builder. */}
+              <StepNavigationButton onClick={onNext}>
+                {isLastStep ? "Finished" : `Next: ${nextStepTitle}`}
+              </StepNavigationButton>
+            </div>
           </div>
         </div>
-      )}
+      </div>
     </section>
   );
 };

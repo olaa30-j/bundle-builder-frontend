@@ -122,20 +122,13 @@ const BuilderSteps = () => {
 
     if (nextStep) {
       setActiveStep(nextStep.id);
-    } else {
-      setActiveStep(null);
-      // TODO: Handle bundle completion.
-    }
+    } 
   };
 
   return (
     // Groups all builder steps in a single container.
     <div className="flex flex-col">
-      {availableSteps.map((step) => {
-        const currentIndex = availableSteps.findIndex(
-          (item) => item.id === step.id
-        );
-
+      {availableSteps.map((step, currentIndex) => {
         const nextStep = availableSteps[currentIndex + 1];
         const selectedCount = selectedCounts[step.key];
 
