@@ -1,6 +1,6 @@
 import type {
   ButtonHTMLAttributes,
-  ReactNode,
+  ReactNode
 } from "react";
 
 type CheckoutButtonProps =
