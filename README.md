@@ -245,14 +245,6 @@ The application considers accessibility through:
 - Loading and error announcements.
 - Descriptive alternative text for meaningful images.
 
-## Responsive Design
-
-The interface adapts to different screen sizes:
-
-- **Mobile:** Single-column product layouts and optimized controls.
-- **Tablet:** Adaptive product grids and responsive spacing.
-- **Desktop:** Expanded layouts and multi-column product displays.
-
 ## Future Improvements
 
 - Automated unit and integration testing.
