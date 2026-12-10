@@ -1,13 +1,11 @@
 # Bundle Builder
 
 A responsive, interactive product bundle builder that allows users to create a customized security system by selecting cameras, subscription plans, sensors, and extra protection products.
-
 The application provides a multi-step configuration experience with product selection, variant management, quantity updates, and real-time bundle pricing review.
 
 ## Overview
 
 Bundle Builder is a product configuration application designed to simplify the process of creating a customized security system.
-
 The project includes a React frontend and a backend codebase responsible for supporting application data and API communication.
 
 Users can:
@@ -198,22 +196,6 @@ The application considers accessibility through:
 - Appropriate ARIA attributes for interactive states.
 - Loading and error announcements.
 - Descriptive alternative text for meaningful images.
-
-## Responsive Design
-
-The interface adapts to different screen sizes:
-
-- **Mobile:** Single-column product layouts and optimized controls.
-- **Tablet:** Adaptive product grids and responsive spacing.
-- **Desktop:** Expanded layouts and multi-column product displays.
-
-## Future Improvements
-
-- Automated unit and integration testing.
-- Enhanced keyboard navigation and focus management.
-- Complete checkout integration.
-- Further performance optimization.
-- Additional accessibility testing.
 
 ## Author
 
