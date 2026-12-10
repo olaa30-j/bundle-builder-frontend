@@ -1,12 +1,11 @@
 # Bundle Builder
-A responsive, interactive product bundle builder that allows users to create a customized security system by selecting cameras, subscription plans, sensors, and extra protection products.
 
-The application provides a multi-step configuration experience with real-time bundle updates, product selection, quantity management, and pricing review.
+A responsive, interactive product bundle builder that allows users to create a customized security system by selecting cameras, subscription plans, sensors, and extra protection products.
+The application provides a multi-step configuration experience with product selection, variant management, quantity updates, and real-time bundle pricing review.
 
 ## Overview
 
-Bundle Builder is a full-stack product configuration application built to simplify the process of creating a customized security system.
-
+Bundle Builder is a product configuration application designed to simplify the process of creating a customized security system.
 The project includes a React frontend and a backend codebase responsible for supporting application data and API communication.
 
 Users can:
@@ -15,32 +14,32 @@ Users can:
 - Add sensors and manage their quantities.
 - Select additional protection products.
 - Review selected products and pricing.
-- Save their system configuration.
-- Proceed to checkout.
+- Track their bundle configuration through an interactive review panel.
 
 ## Features
 
 ### Multi-step Configuration
 - Organized product selection through dedicated steps.
 - Expandable and collapsible step sections.
-- Step validation and selection tracking.
+- Step selection tracking and validation.
 - Responsive layouts across desktop, tablet, and mobile.
 
 ### Product Selection
 - Dynamic product cards.
-- Variant selection, including color options.
+- Product variant selection, including color options.
 - Product availability and quantity limits.
 - Add, increase, and decrease product quantities.
-- Selected product states.
+- Visual feedback for selected products.
 
 ### Bundle Review
 - Centralized summary of selected products.
 - Quantity and pricing calculations.
 - Discount and original price display.
 - Shipping and additional costs where applicable.
+- Real-time updates based on bundle selections.
 
 ### User Experience
-- Responsive UI.
+- Responsive user interface.
 - Loading skeletons.
 - Error and empty states.
 - Accessible interactive controls.
@@ -62,13 +61,17 @@ Users can:
 
 ### Backend
 
-The project also includes backend code to support application data and API communication.
+The project also includes a backend codebase that supports application data and API communication.
 
 Backend technologies and implementation details are documented separately according to the backend codebase.
 
 ## Architecture & Technical Decisions
 
-The application separates UI components, business logic, global state, and server data management to keep the codebase organized and maintainable.
+The application follows a feature-based architecture that separates UI components, business logic, global state, and server data management.
+
+This structure helps keep related functionality together and makes the codebase easier to maintain and extend.
+
+### Project Structure
 
 ```text
 bundle-builder-frontend/
@@ -78,32 +81,37 @@ bundle-builder-frontend/
 │   ├── components/
 │   │   ├── layout/
 │   │   └── ui/
-│   ├── assets/
-│   ├── components/
-│   │   ├── cards/
-│   │   │   ├── camera/
-│   │   │   ├── plan/
-│   │   │   ├── sensor/
-│   │   │   ├── extra-protection/
-│   │   │   └── shared/
-│   │   ├── bundle-steps/
-│   │   └── review/
 │   ├── data/
-│   ├── hooks/
-│   ├── store/
-│   ├── types/
-│   ├── utils/
-│   ├── config/
-│   └── styles/
-├── .env
+│   ├── assets/
+│   ├── features/
+│   │   └── bundle-builder/
+│   │       ├── components/
+│   │       │   ├── cards/
+│   │       │   │   ├── camera/
+│   │       │   │   ├── plan/
+│   │       │   │   ├── sensor/
+│   │       │   │   ├── extra-protection/
+│   │       │   │   └── shared/
+│   │       │   ├── bundle-steps/
+│   │       │   └── review/
+│   │       ├── hooks/
+│   │       ├── store/
+│   │       ├── types/
+│   │       ├── utils/
+│   │       └── config/
+│   └── pages/
+│       └── bundle-builder/
+├── styles/
 ├── index.html
 ├── package.json
 ├── tsconfig.json
 └── vite.config.ts
+```
 
 ### State Management: Zustand
 
 Zustand was selected to manage client-side bundle state, including:
+
 - Selected cameras and variants.
 - Selected subscription plan.
 - Selected sensors and quantities.
@@ -117,6 +125,7 @@ Its lightweight API and minimal boilerplate make it suitable for managing shared
 TanStack Query was selected to handle communication with the backend and manage server-side data.
 
 It provides:
+
 - API data fetching and caching.
 - Loading and error states.
 - Request lifecycle management.
@@ -126,16 +135,16 @@ Using TanStack Query alongside Zustand keeps responsibilities clear: API data is
 
 ### Component Architecture
 
-Reusable components help maintain consistency and reduce duplicated UI logic.
+The application uses reusable components to maintain UI consistency and reduce duplicated presentation code.
 
-Shared product card presentation is separated from product-specific business logic. Camera and extra protection cards retain their own state and selection operations while sharing common UI components.
+Shared product card presentation is organized separately from product-specific business logic. This allows different product types to share common UI elements while keeping their selection behavior and state operations independent.
 
 ## Getting Started
 
 ### Prerequisites
 
-- Node.js (LTS recommended)
-- npm
+- Node.js (LTS recommended).
+- npm.
 
 ### Installation
 
@@ -145,10 +154,10 @@ Clone the repository:
 git clone https://github.com/olaa30-j/bundle-builder-frontend.git
 ```
 
-Navigate to the frontend directory:
+Navigate to the project directory:
 
 ```bash
-cd bundle-builder
+cd bundle-builder-frontend
 ```
 
 Install dependencies:
@@ -156,16 +165,6 @@ Install dependencies:
 ```bash
 npm install
 ```
-
-### Environment Variables
-
-Create a `.env` file in the frontend project root:
-
-```env
-VITE_API_BASE_URL=YOUR_API_BASE_URL
-```
-
-Replace the placeholder with the actual backend API URL.
 
 ### Run Locally
 
@@ -197,26 +196,10 @@ The application considers accessibility through:
 - Loading and error announcements.
 - Descriptive alternative text for meaningful images.
 
-## Responsive Design
-
-The interface adapts to different screen sizes:
-
-- **Mobile:** Single-column product layouts.
-- **Tablet:** Adaptive product grids.
-- **Desktop:** Expanded layouts and multi-column product displays.
-
-## Future Improvements
-
-- Automated unit and integration testing.
-- Enhanced keyboard navigation and focus management.
-- Improved checkout integration.
-- Further performance optimization.
-- Additional accessibility testing.
-
 ## Author
 
 **Ola Adel ElSayed**
 
 Frontend Developer | React & TypeScript
 
-- GitHub: https://github.com/olaa30-j
+- GitHub: [olaa30-j](https://github.com/olaa30-j)
